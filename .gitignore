@@ -1,0 +1,37 @@
+# ==========================================
+# KRISHI YANTRA - CONFIDENTIAL FILES
+# ==========================================
+
+# Project reports / presentation
+Krishi_Yantra_Advanced_Presentation.pptx
+Krishi_Yantra_Project_Report.html
+Project_Report.md
+
+# Database dump
+krishi_yantra.sql
+
+# Database credentials
+db.php
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# ==========================================
+# SYSTEM / EDITOR FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+
+*.log
+*.tmp
+*.temp
